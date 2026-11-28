@@ -1,14 +1,14 @@
 
-# iphone-5s-debian-xfce
+# iphone-5s-debian
 
-Boot a self-contained Debian ARM64 (`aarch64`) root filesystem with **XFCE4** directly on an **iPhone 5s (A7)** via PongoOS—built and pushed from **macOS** without requiring a Lightning-to-USB Camera Adapter, external keyboard, or active USB netboot server.
+Boot a self-contained Debian ARM64 (`aarch64`) root filesystem with SSH and other capabilities directly on an **iPhone 5s (A7)** via PongoOS—built and pushed from **macOS** without requiring a Lightning-to-USB Camera Adapter, external keyboard, or active USB netboot server.
 
-![XFCE running on iPhone 5s](./screenshot.jpg)
+![Linux running on iPhone 5s](./screenshot.jpg)
 
 ## Highlights
 * **macOS-First Loader Workflow:** Uses Homebrew `libusb` (`DYLD_LIBRARY_PATH`) and a fast polling loop to catch the PongoOS USB hand-off reliably on macOS.
 * **No `unknown-block(1,0)` Panics:** Passes explicit `ramdisk_size` and `root=/dev/ram0 rw` arguments so the A7 kernel mounts the `cpio.gz` ramdisk cleanly.
-* **Standalone Offline GUI:** Boots directly into an autologged XFCE4 session with `xfce4-terminal` open on launch—zero peripheral input required during boot.
+* **Standalone Offline GUI:** Boots directly into an autologged  session with zero peripheral input required during boot.
 
 ---
 
@@ -94,7 +94,7 @@ Because macOS cannot natively `chroot` into a Linux ARM64 filesystem to run `apt
    sudo mount --bind /sys sys/
    ```
 
-2. Install XFCE4, Xorg framebuffer support, and `xfce4-terminal`:
+2. Install XFCE4, Xorg framebuffer support, and `xfce4-terminal` (Optional):
    ```bash
    sudo chroot . apt-get update
    sudo chroot . apt-get install -y xfce4 xfce4-terminal xinit xserver-xorg-video-fbdev
