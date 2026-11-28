@@ -9,7 +9,7 @@ Boot a self-contained Debian ARM64 (`aarch64`) root filesystem with SSH and othe
 * **macOS-First Loader Workflow:** Uses Homebrew `libusb` (`DYLD_LIBRARY_PATH`) and a fast polling loop to catch the PongoOS USB hand-off reliably on macOS.
 * **No `unknown-block(1,0)` Panics:** Passes explicit `ramdisk_size` and `root=/dev/ram0 rw` arguments so the A7 kernel mounts the `cpio.gz` ramdisk cleanly.
 * **Standalone Offline GUI:** Boots directly into an autologged  session with zero peripheral input required during boot.
-
+* **Check out our TikTok for a video tutorial:** https://www.tiktok.com/@retrophone6
 ---
 
 ## Repository Layout
