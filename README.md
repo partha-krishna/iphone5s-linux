@@ -1,4 +1,4 @@
-```markdown
+
 # iphone-5s-debian-xfce
 
 Boot a self-contained Debian ARM64 (`aarch64`) root filesystem with **XFCE4** directly on an **iPhone 5s (A7)** via PongoOS—built and pushed from **macOS** without requiring a Lightning-to-USB Camera Adapter, external keyboard, or active USB netboot server.
